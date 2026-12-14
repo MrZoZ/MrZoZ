@@ -1,30 +1,16 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0d1117,100:161b22&text=Zeyad%20Wael&fontColor=e6edf3&fontSize=50&fontAlignY=40&desc=Software%20Development%20Engineer&descAlignY=62&descSize=22&descAlign=50&stroke=1f6feb&strokeWidth=1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0d1117,100:161b22&text=Zeyad%20Wael&fontColor=e6edf3&fontSize=50&fontAlignY=40&desc=Software%20Development%20Engineer&descAlignY=62&descSize=22&descAlign=50&stroke=1f6feb&strokeWidth=1" />
 
-<br/>
+<br/><br/>
 
-**Backend & Languages**
+<img src="https://skillicons.dev/icons?i=go,python,ts,react,vite,mongodb,postgres,kubernetes,docker,helm&theme=dark&perline=10" width="680" alt="Skills" />
 
-<img height="64" src="https://skillicons.dev/icons?i=go,python,typescript&theme=dark&perline=3" alt="Go, Python, TypeScript" />
+<br/><br/>
 
-**Frontend**
-
-<img height="64" src="https://skillicons.dev/icons?i=react,vite&theme=dark&perline=2" alt="React, Vite" />
-
-**Databases**
-
-<img height="64" src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark&perline=2" alt="MongoDB, PostgreSQL" />
-
-**DevOps**
-
-<img height="64" src="https://skillicons.dev/icons?i=docker,kubernetes,helm&theme=dark&perline=3" alt="Docker, Kubernetes, Helm" />
-
-<br/>
-
-<a href="https://www.linkedin.com/in/zeyad-wael-964a98203"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:Zeyad.wael.2003@outlook.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-<a href="./CV.pdf"><img src="https://img.shields.io/badge/CV-1f6feb?style=flat-square&logo=readthedocs&logoColor=white" alt="CV" /></a>
+<a href="https://www.linkedin.com/in/zeyad-wael-964a98203"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:Zeyad.wael.2003@outlook.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
+<a href="./CV.pdf"><img src="https://img.shields.io/badge/CV-1f6feb?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
 
 </div>
 
@@ -33,9 +19,9 @@
 ### About me
 
 - Software Development Engineer based in El Sheikh Zayed, Giza, Egypt
-- I build full-stack web applications and backend services
-- I work on DevOps: containers, Kubernetes, and Helm deployments
-- Currently a Software Engineer at Orange Business
+- I build full-stack applications, backend services, and DevOps pipelines
+- I enjoy turning ideas into reliable products that run in production
+- Currently learning Kubernetes and system design
 
 ---
 
