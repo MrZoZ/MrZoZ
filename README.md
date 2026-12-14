@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0d1117,100:161b22&text=Zeyad%20Wael&fontColor=e6edf3&fontSize=50&fontAlignY=40&desc=Software%20Development%20Engineer&descAlignY=62&descSize=22&descAlign=50&stroke=1f6feb&strokeWidth=1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,50:161b22,100:1f6feb&text=Zeyad%20Wael&fontColor=e6edf3&fontSize=58&fontAlignY=38&desc=Software%20Development%20Engineer&descAlignY=60&descSize=22&animation=fadeIn" />
 
 <br/>
 
@@ -11,9 +11,9 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/zeyad-wael-964a98203"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:Zeyad.wael.2003@outlook.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-<a href="./CV.pdf"><img src="https://img.shields.io/badge/Download-CV-E34F26?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV" /></a>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
+<img src="https://img.shields.io/badge/Download-CV-E34F26?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV" />
 
 </div>
 
