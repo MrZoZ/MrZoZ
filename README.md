@@ -4,7 +4,9 @@
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=go,python,ts,react,vite,mongodb,postgres,kubernetes,docker,helm&theme=dark&perline=10" width="680" alt="Skills" />
+<p>
+<img src="https://skillicons.dev/icons?i=go&theme=dark" height="56" alt="Go" /> <img src="https://skillicons.dev/icons?i=python&theme=dark" height="56" alt="Python" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="56" alt="TypeScript" /> | <img src="https://skillicons.dev/icons?i=react&theme=dark" height="56" alt="React" /> <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="56" alt="Vite" /> | <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="56" alt="MongoDB" /> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="56" alt="PostgreSQL" /> | <img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" height="56" alt="Kubernetes" /> <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="56" alt="Docker" />
+</p>
 
 <br/><br/>
 
