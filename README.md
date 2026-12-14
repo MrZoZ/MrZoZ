@@ -5,7 +5,7 @@
 <br/>
 
 <table>
-<tr><th align="center">Languages</th><th align="center">Frontend</th><th align="center">Databases</th><th align="center">DevOps</th></tr>
+<tr><th align="center">Backend</th><th align="center">Frontend</th><th align="center">Databases</th><th align="center">DevOps</th></tr>
 <tr><td align="center"><img src="https://skillicons.dev/icons?i=go&theme=dark" height="48" alt="Go" /> <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="48" alt="TypeScript" /></td><td align="center"><img src="https://skillicons.dev/icons?i=react&theme=dark" height="48" alt="React" /> <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="48" alt="Vite" /></td><td align="center"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="48" alt="MongoDB" /> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="48" alt="PostgreSQL" /></td><td align="center"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" height="48" alt="Kubernetes" /> <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="48" alt="Docker" /></td></tr>
 </table>
 
