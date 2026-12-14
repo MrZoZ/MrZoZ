@@ -4,15 +4,16 @@
 
 <br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=go&theme=dark" height="48" alt="Go" /> <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="48" alt="TypeScript" />&nbsp;&nbsp;<sub>│</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=react&theme=dark" height="48" alt="React" /> <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="48" alt="Vite" />&nbsp;&nbsp;<sub>│</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="48" alt="MongoDB" /> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="48" alt="PostgreSQL" />&nbsp;&nbsp;<sub>│</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" height="48" alt="Kubernetes" /> <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="48" alt="Docker" />
-</p>
+<table>
+<tr><th align="center">Languages</th><th align="center">Frontend</th><th align="center">Databases</th><th align="center">DevOps</th></tr>
+<tr><td align="center"><img src="https://skillicons.dev/icons?i=go&theme=dark" height="48" alt="Go" /> <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="48" alt="TypeScript" /></td><td align="center"><img src="https://skillicons.dev/icons?i=react&theme=dark" height="48" alt="React" /> <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="48" alt="Vite" /></td><td align="center"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="48" alt="MongoDB" /> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="48" alt="PostgreSQL" /></td><td align="center"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" height="48" alt="Kubernetes" /> <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="48" alt="Docker" /></td></tr>
+</table>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/zeyad-wael-964a98203"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:Zeyad.wael.2003@outlook.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-<a href="./CV.pdf"><img src="https://img.shields.io/badge/CV-1f6feb?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
+<a href="./CV.pdf"><img src="https://img.shields.io/badge/Download-CV-E34F26?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV" /></a>
 
 </div>
 
@@ -27,14 +28,19 @@
 
 ---
 
+<div align="center">
+
 ### Experience
 
-| Role | Company | Period |
-| --- | --- | --- |
-| Software Engineer | Orange Business | Aug 2025 – Present |
-| Full Stack & DevOps Intern | Orange Innovation | Sep 2024 – Jan 2025 |
-| Teaching Assistant | Nile University | Sep 2024 – Jun 2025 |
-| C/C++ Intern | Orange Innovation | Aug 2022 – Sep 2022 |
+<table>
+<tr><th>Role</th><th>Company</th><th>Period</th></tr>
+<tr><td>Software Engineer</td><td>Orange Business</td><td>Aug 2025 – Present</td></tr>
+<tr><td>Full Stack & DevOps Intern</td><td>Orange Innovation</td><td>Sep 2024 – Jan 2025</td></tr>
+<tr><td>Teaching Assistant</td><td>Nile University</td><td>Sep 2024 – Jun 2025</td></tr>
+<tr><td>C/C++ Intern</td><td>Orange Innovation</td><td>Aug 2022 – Sep 2022</td></tr>
+</table>
+
+</div>
 
 ---
 
